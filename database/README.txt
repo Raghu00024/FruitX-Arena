@@ -1,0 +1,1 @@
+The SQLite database file `game_data.db` is generated here automatically when the game first runs. Do not delete this file unless you want to reset local progress.

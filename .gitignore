@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+build/
+dist/
+*.spec
+*.apk
+*.log
+venv/
+database/game_data.db
+.DS_Store

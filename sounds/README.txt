@@ -1,0 +1,1 @@
+Place audio assets here. Supported formats: WAV, OGG, MP3. Add sound effects for sword slashes, fruit slicing, explosions, and background music.
